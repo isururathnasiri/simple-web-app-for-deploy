@@ -17,7 +17,7 @@ function App() {
         </div>
         <div>
           <h1>I'm Isuru Rathnasiri</h1>
-          <p>Automate Deployment</p>
+          <p>Automate Deployment Test</p>
           <p>Deployment process is Ok</p>
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
