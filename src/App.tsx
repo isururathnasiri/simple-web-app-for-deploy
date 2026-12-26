@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import heroImg from './assets/images.png'
+import heroImg from './assets/hornet.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
