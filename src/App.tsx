@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import heroImg from './assets/hornet.png'
+import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
@@ -16,8 +16,8 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Lakshan</h1>
-          <p>පකද බලන්නේ?</p>
+          <h1>Isuru Rathnasiri</h1>
+          <p>Test</p>
           <p>Deployment process is Ok</p>
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
