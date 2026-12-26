@@ -30,6 +30,6 @@ jobs:
       - name: Deploy build to EC2
         run: |
           rsync -avz dist/ \
-          ${{ secrets.EC2_USER }}@{{ secrets.EC2_HOST }}:${{ secrets.EC2_APP_PATH }}
+          ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:${{ secrets.EC2_APP_PATH }}
             
       
