@@ -16,9 +16,9 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Isuru</h1>
-          <p>Test</p>
-          <p>Deployment process is Ok</p>
+          <h1>Isuru Heshan Rathnasiri</h1>
+          <p>This is test</p>
+          <p>Deployment process check</p>
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
