@@ -16,7 +16,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Isuru Heshan Rathnasiri</h1>
+          <h1>Isuru Heshan</h1>
           <p>This is test</p>
           <p>Deployment process check</p>
           <p>
